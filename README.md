@@ -23,15 +23,7 @@ You don't need to know how to code, and you don't need to ask an AI to build it.
 
 1. **Download** [`starter-template.html`](starter-template.html) (open it, then use the download/raw button).
 2. **Try it first** — just double-click the file to open it in your browser. It runs entirely on your own computer. Name what you're stepping back from, pick a start date, and check in.
-3. **Want it online, like mine?**
-   - Make a free account at [github.com](https://github.com).
-   - Create a new **public** repository.
-   - Upload the file and rename it `index.html`.
-   - In the repo's **Settings -> Pages**, set the source to *Deploy from a branch* (main / root).
-   - In a minute or two, GitHub gives you your own free public link.
-4. Or **fork this repo** (the "Fork" button up top) to copy the whole thing into your own account in one click, then swap in the starter.
-
-Your entries are saved only in your own browser, private to you, until *you* decide to share them.
+3. It's PRIVATE on your computer, so no one else can read or see it :)
 
 ## What the template does
 
